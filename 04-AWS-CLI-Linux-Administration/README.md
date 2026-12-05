@@ -478,7 +478,7 @@ Sanitised report:
 
 [`reports/health-report.txt`](reports/health-report.txt)
 
-![Linux Health Check Report](screenshots/11-health-check-report.png)
+![Linux Health Check Report](screenshots/11-health-check-report.JPG)
 
 ## Troubleshooting and Learning
 
