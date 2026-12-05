@@ -1,0 +1,28 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: Project 05 - Create a secure S3 bucket using AWS CloudFormation
+
+Resources:
+  PortfolioS3Bucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: AES256
+      VersioningConfiguration:
+        Status: Enabled
+      Tags:
+        - Key: Project
+          Value: CloudOps-Portfolio
+        - Key: Environment
+          Value: Learning
+
+Outputs:
+  BucketName:
+    Description: Name of the created S3 bucket
+    Value: !Ref PortfolioS3Bucket
