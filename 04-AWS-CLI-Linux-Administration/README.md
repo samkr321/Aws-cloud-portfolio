@@ -371,6 +371,7 @@ The script checks:
 ### Script Location
 
 [`scripts/server-health-check.sh`](scripts/server-health-check.sh)
+![Server-health-check-script](screenshots/12-server-health-check-script.JPG)
 
 ### Make the Script Executable
 
@@ -477,7 +478,7 @@ Sanitised report:
 
 [`reports/health-report.txt`](reports/health-report.txt)
 
-![Linux Health Check Report](screenshots/05-health-check-report.png)
+![Linux Health Check Report](screenshots/11-health-check-report.png)
 
 ## Troubleshooting and Learning
 
