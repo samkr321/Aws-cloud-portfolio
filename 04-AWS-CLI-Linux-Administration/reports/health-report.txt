@@ -1,0 +1,30 @@
+===== SERVER HEALTH REPORT =====
+
+Date and Time:
+Sat Dec  5 19:41:48 IST 2026
+
+Hostname:
+EC2-Linux-Server
+
+System Uptime:
+ 19:41:48 up 11 min,  0 users,  load average: 0.00, 0.00, 0.00
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           913Mi       179Mi       431Mi       0.0Ki       302Mi       601Mi
+Swap:             0B          0B          0B
+
+Root Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p1  8.0G  1.8G  6.2G  22% /
+
+Kernel:
+6.18.48-109.150.amzn2023.x86_64
+
+Apache Service:
+Apache is RUNNING
+
+Local Website Test:
+Website is RESPONDING
+
+===== REPORT COMPLETE =====
