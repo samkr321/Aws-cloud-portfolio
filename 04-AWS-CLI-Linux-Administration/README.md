@@ -349,9 +349,9 @@ sudo journalctl -p err -n 15 --no-pager
 
 **Result:** Analysed Apache access logs, HTTP response codes, service events, and system error messages. Observed automated internet scanning requests in the access logs, including unsuccessful requests. These entries alone do not establish that the instance was compromised.
 
-![Apache Log Analysis](screenshots/11-apache-log-analysis.JPG)
+![Apache Log Analysis](screenshots/10-http-apache-log-analysis.JPG)
 
-## Step 11: Create a Bash Server Health-Check Script
+## Step 11: Created a Bash Server Health-Check Script
 
 ### Objective
 
