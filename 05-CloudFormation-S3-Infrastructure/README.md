@@ -40,6 +40,10 @@ flowchart TD
     H --> J[Download Previous Version]
 ```
 
+## Architecture Diagram
+
+![AWS CloudFormation S3 Architecture](./architecture/architecture-diagram.png)
+
 ## Implementation Steps
 
 ### 1. Create the CloudFormation Template
